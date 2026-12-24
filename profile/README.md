@@ -34,4 +34,4 @@
 
 <br>
 
-<p align="center"><sub>AGPL-3.0, with a commercial licence for anyone who prefers one · A Mojo Layers project · hello@onrig.dev</sub></p>
+<p align="center"><sub>AGPL-3.0, with a commercial licence for anyone who prefers one · A <a href="https://mojolayers.com">Mojo Layers</a> project · hello@onrig.dev</sub></p>
